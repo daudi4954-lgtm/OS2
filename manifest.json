@@ -1,0 +1,9 @@
+{
+  "name": "Online Stationery",
+  "short_name": "Stationery",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#8d23b6",
+  "icons": []
+}
